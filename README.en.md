@@ -73,7 +73,7 @@ Models are grouped by category, provider, and sub-series. Series can be collapse
 | Check-in and balance | Configure check-ins for compatible sites and view balance or low-balance alerts |
 | Import and export | Import site bundles or CSV files, and export your own site data |
 
-MWB supports New-API, One-API, Sub2API, Coco model plazas, and some model marketplaces / aggregator APIs. Availability depends on each site's interfaces, permissions, and verification requirements.
+MWB supports New-API, One-API, Sub2API, and some model marketplaces / aggregator APIs. Availability depends on each site's interfaces, permissions, and verification requirements.
 
 ## Getting started
 
