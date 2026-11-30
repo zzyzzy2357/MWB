@@ -1,0 +1,243 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>度量衡 · MWB | 项目说明</title><style>body{margin:0;background:#f3eee3;color:#282820;font:16px/1.8 system-ui,-apple-system,Segoe UI,Microsoft YaHei,sans-serif}.langbar{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:8px;padding:12px;background:#fffdf8ed;border-bottom:1px solid #e6dccb;backdrop-filter:blur(8px)}.langbar button{border:1px solid #ddcdb7;border-radius:20px;background:#fffdf8;color:#48453d;padding:8px 18px;font:600 14px system-ui,sans-serif;cursor:pointer}.langbar button[aria-pressed=true]{background:#bc4b31;border-color:#bc4b31;color:white}.shell{max-width:1040px;margin:28px auto;padding:0 24px}.article{background:#fffdf8;border:1px solid #e6dccb;border-radius:22px;padding:52px 72px;box-shadow:0 14px 44px #59452812}h1,h2,h3{line-height:1.4}h1{font-size:2.4rem}h2{font-size:1.55rem;margin-top:2.4em;border-bottom:1px solid #e6dccb;padding-bottom:.4em}h3{font-size:1.15rem;margin-top:1.8em}a{color:#bc4b31;text-decoration:none}a:hover{text-decoration:underline}table{width:100%;border-collapse:collapse}th,td{border:1px solid #e6dccb;padding:10px 14px;text-align:left}th{background:#f8f3e9}blockquote{margin:1.5em 0;padding:12px 20px;background:#f8f3e9;border-left:4px solid #bc4b31}img{max-width:100%;height:auto;border-radius:10px}div[align=center]{text-align:center}details{padding:14px;background:#f8f3e9;border-radius:12px}summary{cursor:pointer;color:#bc4b31}.preview-note{background:#fff3d9;text-align:center;padding:8px;color:#795b25;font-size:13px}@media(max-width:700px){.shell{margin:12px auto;padding:0 10px}.article{padding:28px 20px}h1{font-size:1.9rem}}</style><nav class="langbar" role="group" aria-label="Language"><button type="button" id="tab-zh" aria-controls="panel-zh" aria-pressed="true" lang="zh-CN">简体中文</button><button type="button" id="tab-en" aria-controls="panel-en" aria-pressed="false" lang="en">English</button></nav><main class="shell"><article class="article"><section id="panel-zh" aria-labelledby="tab-zh"><div align="center">
+
+<img src="docs/images/logo.png" width="84" alt="度量衡 MWB 图标" />
+
+<h1>度量衡 · MWB</h1>
+<p><strong>一衡定尺，万站同价</strong></p>
+<p>同一模型在哪家最便宜，一眼看清。</p>
+<p>AI API 中转站比价与密钥管理工具</p>
+<p><strong>免费使用 · Windows 桌面 · 本地管理 · 浅色 / 深色主题</strong></p>
+<p><a href="https://github.com/zzyzzy2357/MWB/blob/main/README.md">简体中文</a> · <a href="https://github.com/zzyzzy2357/MWB/blob/main/README.en.md">English</a> · <a href="index.html">双语网页（可点击切换）</a></p>
+<p><a href="https://github.com/zzyzzy2357/MWB/releases">下载软件</a> · <a href="#%E5%87%A0%E6%AD%A5%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8">使用方法</a> · <a href="https://github.com/zzyzzy2357/MWB/issues">问题反馈</a> · <a href="#%E6%89%93%E8%B5%8F%E6%94%AF%E6%8C%81">打赏支持</a></p>
+</div>
+
+<h2>为什么叫「度量衡」</h2>
+<p>这个软件的灵感，来自秦始皇统一度量衡。</p>
+<p>挑选 AI API 中转站时，我经常遇到同一个问题：同一个模型，有的站点看面价，有的看分组倍率，有的还要乘上充值比例。再加上人民币、美元、每百万 Token、按次、按秒等不同口径，光看一个「低倍率」，很难知道最后到底要花多少钱。</p>
+<p>所以，我想做一把统一的尺子，把这些不同的计价方式放到同一个标准下比较。这就是「度量衡」名字的由来。</p>
+<p>它希望帮你少翻几个网页、少算几遍倍率，在选择之前，把价格看清楚。</p>
+<h2>界面预览</h2>
+<p><img src="docs/images/overview-light.png" alt="度量衡浅色主题：公开站点与模型比价"></p>
+<details>
+<summary>查看深色主题</summary>
+
+<p><img src="docs/images/overview-dark.png" alt="度量衡深色主题：公开站点与模型比价"></p>
+</details>
+
+<p><em>截图使用隔离的公开站点样例，不含个人收藏、账号、余额或密钥。报价仅用于展示界面，不代表当前价格，也不构成站点推荐。</em></p>
+<h2>你可以用它做什么</h2>
+<h3>把不同站点的报价放在一起看</h3>
+<ul>
+<li>按统一口径折算人民币价格，也可以切换美元展示；输入、输出价格分别列出。</li>
+<li>在同一模型下查看各站点及分组报价，比较可用的低价档位。</li>
+<li>支持按量、按次，以及图片、视频等不同计费方式；不同计费单位分别展示。</li>
+<li>查看官方参考价、官价倍率与美元 / 人民币汇率，区分原厂来源和汇总平台来源。</li>
+<li>默认隐藏高于同口径官价的模型，可在设置中开启显示。</li>
+</ul>
+<p><strong>不只看倍率，还核对站点自己显示的充值价。</strong> 在单位与计费条件一致时，优先采用站点公示的充值价格，并与软件计算结果交叉校验。差异超过 <strong>5%</strong> 时会标红提示，保留参考报价，但不将其作为最低价推荐。</p>
+<p><strong>运行指标只采信站点公开的数据。</strong> 抓取时若模型目录或公开价目接口提供缓存命中率、Token 吞吐量（tok/s）或调用成功率，软件会一并保存并在报价详情中标注来源。未提供的指标保持未知；软件不会为测成功率额外发起调用，也不会从缓存价格或倍率推算。只有站点明确公布调用成功率不低于 <strong>90%</strong> 的模型会在同一二次系列内优先显示；其他模型仍可查看，最低价仍按真实价格单独计算。</p>
+<h3>模型多，也能按系列找</h3>
+<p>支持 Claude、GPT、Gemini、Grok、DeepSeek、通义千问、Kimi、GLM 等模型，以及图片、视频和小众模型。</p>
+<p>模型按类别、厂商、二次系列组织，系列可以独立折叠。常规列表默认展开前两个系列，其余折叠；小众模型默认折叠。每个系列超过 10 个模型时独立分页，上下均可翻页。搜索框输入即搜索，排序在系列内部生效。</p>
+<h3>管理自己的站点和密钥</h3>
+<table>
+<thead>
+<tr>
+<th>功能</th>
+<th>可以做什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>站点分类</td>
+<td>收藏、公开站点、需登录站点、聚合类站点、待确认站点分别管理</td>
+</tr>
+<tr>
+<td>即时搜索</td>
+<td>根据站点名称、网址关键词搜索；模型也有独立搜索框</td>
+</tr>
+<tr>
+<td>右键操作</td>
+<td>进入多选，批量更新、收藏、签到、迁移分类、清除登录状态或删除</td>
+</tr>
+<tr>
+<td>内置登录窗口</td>
+<td>登录站点后读取会话；也可以在模型广场页面尝试匿名抓取</td>
+</tr>
+<tr>
+<td>密钥管理</td>
+<td>在兼容站点查看、创建、复制、删除密钥，并导入 CC Switch</td>
+</tr>
+<tr>
+<td>签到与余额</td>
+<td>为兼容站点配置一键签到，查看余额与低余额提醒</td>
+</tr>
+<tr>
+<td>导入与导出</td>
+<td>导入站点包或 CSV，也可导出自己的站点资料</td>
+</tr>
+</tbody></table>
+<p>适配 New-API、One-API、Sub2API、Coco 模型广场和部分模型市场 / 聚合 API 站点。具体能否抓取、登录或签到，取决于站点接口、权限和验证方式。</p>
+<h2>几步开始使用</h2>
+<ol>
+<li><strong>下载并解压。</strong> 在 <a href="https://github.com/zzyzzy2357/MWB/releases">Releases</a> 下载 Windows x64 版本，完整解压后双击 MWB.exe。请保留同目录的其他文件，不要只取出 EXE。</li>
+<li><strong>添加站点。</strong> 自行填写站点地址，或点击「一键拉取公共库站点」，确认订阅地址后导入。默认提供推荐地址，也可以改成自己的来源。</li>
+<li><strong>按需登录。</strong> 公开价目可以匿名抓取；需要账号的站点，通过站点标签上的登录入口登录。</li>
+<li><strong>查看报价。</strong> 进入左侧「一键比价」，按厂商、系列或模型关键词查找，再点「详情」查看各站报价与分组。</li>
+<li><strong>需要时重新计算。</strong> 「开始比价」根据现有报价重新计算排序；「重新抓取」负责后台补抓当天尚未成功更新的站点。</li>
+</ol>
+<p><strong>运行环境：</strong> Windows 10 / 11，x64；需要 Microsoft Edge WebView2 Runtime，如软件提示缺失，请先安装。</p>
+<blockquote>
+<p><strong>软件本体不内置任何中转站清单。</strong> 首次使用需自行添加站点，或主动订阅外部公共库。公共库是可选来源，收录不代表作者认可该站点。</p>
+</blockquote>
+<h2>数据什么时候更新</h2>
+<p>打开软件先显示本地保存的报价，再在后台检查哪些站点今天尚未成功更新。</p>
+<ul>
+<li><strong>当天已成功抓取：</strong> 继续使用当天数据，不重复请求。</li>
+<li><strong>今天还没更新：</strong> 后台安排抓取；手动点名重新抓取时，该站点优先。</li>
+<li><strong>抓取失败：</strong> 保留上一次成功的报价，继续显示最后成功时间，不会因为这次失败清空列表。</li>
+<li><strong>自动补抓：</strong> 重试失败和当日未更新站点，直到全部完成，或连续三轮失败数与未更新数均不再变化时停止。</li>
+</ul>
+<p>站点页面右上角显示<strong>最后成功抓取时间</strong>：当天为绿色，历史数据为红色并提示可能过期。「当天」以电脑本地时区的零点为界。官价与汇率也会按日同步，失败时保留上次成功的数据。</p>
+<p>「待确认站点」表示尚不能确定价目是否可匿名访问，和「需登录站点」是两个独立类别。</p>
+<h2>隐私与数据</h2>
+<ul>
+<li>站点配置和账户资料保存在本机；保存的密码、Cookie、访问令牌等敏感字段使用 Windows 当前用户范围的 DPAPI 加密保护。</li>
+<li>使用网络功能时，会访问你添加的站点，以及官价、汇率、订阅和更新来源；登录、创建密钥、签到等操作需要与对应站点通信。</li>
+<li>「分享中转站到公共库」需要你主动提交，只分享站点地址，不附带账号、密码、Cookie、余额或密钥。</li>
+<li>导出时可选择是否包含敏感信息；<strong>包含敏感信息的导出文件可能含明文凭据，请勿公开分享。</strong></li>
+</ul>
+<p>反馈问题时，建议附上软件版本、出错步骤和已遮挡敏感信息的截图。请不要在公开 Issue 中贴出密钥、Cookie、账号或完整数据库。</p>
+<h2>打赏支持</h2>
+<p><strong>度量衡目前免费提供给大家使用。</strong> 软件免费不代表中转站的 API 调用免费，调用费用仍由对应服务商收取。</p>
+<p>如果它帮你省下了查价、换算和整理站点的时间，欢迎自愿打赏，支持后续维护与适配。不打赏也可以正常使用，不影响软件功能。</p>
+<div align="center">
+<img src="docs/images/donate.png" width="340" alt="打赏支持二维码" />
+<p>谢谢你的支持，也谢谢每一条认真反馈。</p>
+</div>
+
+<h2>反馈与使用说明</h2>
+<p>发现价格错误、站点不兼容或界面问题，欢迎通过 <a href="https://github.com/zzyzzy2357/MWB/issues">GitHub Issues</a> 反馈。价格问题请尽量说明模型、分组、计费单位和站点公示价格，方便核对。</p>
+<p>度量衡提供价格整理和比较，不提供中转服务、不参与充值交易。报价会受抓取时间、账户权限、充值活动、阶梯规则和汇率影响，最低展示价也不等于对服务质量或模型真实性的保证。实际使用前，请核对条件并小额测试。</p>
+<p>本项目采用自定义免费使用条款，个人或商业使用均不收取软件费用；分享与分发请遵守 <a href="https://github.com/zzyzzy2357/MWB/blob/main/LICENSE">LICENSE</a>。</p>
+</section><section id="panel-en" aria-labelledby="tab-en" hidden><div align="center">
+
+<img src="docs/images/logo.png" width="84" alt="MWB logo" />
+
+<h1>MWB · Du Liang Heng</h1>
+<p><strong>One standard. Clear prices across relay services.</strong></p>
+<p>See at a glance where the same model costs less.</p>
+<p>An AI API relay price-comparison and key-management tool</p>
+<p><strong>Free to use · Windows desktop · Local data · Light and dark themes</strong></p>
+<p><a href="https://github.com/zzyzzy2357/MWB/blob/main/README.md">简体中文</a> · <a href="https://github.com/zzyzzy2357/MWB/blob/main/README.en.md">English</a> · <a href="index.html">Bilingual webpage (click to switch)</a></p>
+<p><a href="https://github.com/zzyzzy2357/MWB/releases">Download</a> · <a href="#getting-started">Getting started</a> · <a href="https://github.com/zzyzzy2357/MWB/issues">Feedback</a> · <a href="#support-the-project">Support the project</a></p>
+</div>
+
+<h2>Why “Du Liang Heng”?</h2>
+<p>The idea for this project came from the story of Qin Shi Huang unifying weights and measures.</p>
+<p>When comparing AI API relay services, I kept running into the same problem: the same model might be priced using a base rate, a group multiplier, and a recharge ratio. Add different currencies and billing units—per million tokens, per request, or per second—and a low-looking multiplier does not tell you what you will actually pay.</p>
+<p>I wanted to build one consistent measuring stick for these different pricing rules. That is the idea behind <strong>Du Liang Heng</strong>—the Chinese term for weights and measures.</p>
+<p>The goal is simple: spend less time switching between sites and recalculating rates, and make the prices easier to compare before choosing a service.</p>
+<h2>Screenshots</h2>
+<p><img src="docs/images/overview-light.png" alt="MWB light theme with public sites and model comparisons"></p>
+<details>
+<summary>View the dark theme</summary>
+
+<p><img src="docs/images/overview-dark.png" alt="MWB dark theme with public sites and model comparisons"></p>
+</details>
+
+<p><em>Screenshots use an isolated sample of public sites. They do not show personal favorites, accounts, balances, or API keys. Prices are illustrative snapshots, not live quotes or endorsements of any provider.</em></p>
+<h2>What you can do with MWB</h2>
+<h3>Compare prices across sites</h3>
+<ul>
+<li>Convert quotes to a consistent RMB basis, with an option to display USD; input and output prices are shown separately.</li>
+<li>Compare offers and groups for the same model across compatible sites.</li>
+<li>View different billing types—including token, request, image, and video pricing—in their respective units.</li>
+<li>See official reference prices, price ratios, and the USD/CNY exchange rate, with source information where available.</li>
+<li>Models priced above the comparable official price are hidden by default; this can be changed in Settings.</li>
+</ul>
+<p><strong>MWB also checks a site&#39;s own displayed recharge price.</strong> When units and billing conditions match, the site&#39;s displayed recharge price takes precedence and is cross-checked against MWB&#39;s calculation. A difference greater than <strong>5%</strong> is flagged in red. The quote remains visible for reference but is excluded from lowest-price recommendations.</p>
+<p><strong>Runtime metrics are used only when a site publishes them.</strong> If a model catalog or public pricing endpoint reports cache-hit rate, token throughput (tok/s), or call success rate, MWB saves the values and labels them as site-reported in quote details. Missing metrics remain unknown. MWB does not send extra requests to measure success rates or infer them from cache prices or multipliers. Models with a site-reported call success rate of at least <strong>90%</strong> are prioritized within the same sub-series; other models remain available, and the actual lowest price is still calculated separately.</p>
+<h3>Find models by family and series</h3>
+<p>Browse models from Claude, GPT, Gemini, Grok, DeepSeek, Qwen, Kimi, GLM, and others, as well as image, video, and niche models.</p>
+<p>Models are grouped by category, provider, and sub-series. Series can be collapsed independently: the first two regular series are expanded by default, later ones are collapsed, and niche models start collapsed. Series with more than 10 models have their own pagination. Search updates as you type, and sorting stays within each series.</p>
+<h3>Manage your own sites and API keys</h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site categories</td>
+<td>Organize favorites, public sites, login-required sites, marketplace/aggregator sites, and sites awaiting confirmation</td>
+</tr>
+<tr>
+<td>Instant search</td>
+<td>Search site names and URLs; model search is available separately</td>
+</tr>
+<tr>
+<td>Right-click actions</td>
+<td>Enter multi-select to update, favorite, check in, recategorize, clear login state, or remove selected sites</td>
+</tr>
+<tr>
+<td>Built-in login window</td>
+<td>Sign in to a site to use its session, or try an anonymous model-catalog fetch</td>
+</tr>
+<tr>
+<td>Key management</td>
+<td>View, create, copy, and delete keys on compatible sites; import into CC Switch</td>
+</tr>
+<tr>
+<td>Check-in and balance</td>
+<td>Configure check-ins for compatible sites and view balance or low-balance alerts</td>
+</tr>
+<tr>
+<td>Import and export</td>
+<td>Import site bundles or CSV files, and export your own site data</td>
+</tr>
+</tbody></table>
+<p>MWB supports New-API, One-API, Sub2API, Coco model plazas, and some model marketplaces / aggregator APIs. Availability depends on each site&#39;s interfaces, permissions, and verification requirements.</p>
+<h2>Getting started</h2>
+<ol>
+<li><strong>Download and extract.</strong> Get the Windows x64 version from <a href="https://github.com/zzyzzy2357/MWB/releases">Releases</a>, extract the entire folder, and run MWB.exe. Keep the companion files in place; do not copy out only the executable.</li>
+<li><strong>Add sites.</strong> Enter a site address yourself, or choose “Fetch public site library” and confirm the subscription source before importing. The recommended source is prefilled and can be changed.</li>
+<li><strong>Sign in if needed.</strong> Public catalogs may be fetched anonymously. For private catalogs, sign in through the site&#39;s entry in the sidebar.</li>
+<li><strong>Compare quotes.</strong> Open “One-click comparison” and browse by provider, series, or model search. Select “Details” to inspect offers and groups.</li>
+<li><strong>Recalculate or refresh.</strong> “Start comparison” recalculates the sort order from saved quotes. “Refresh” fetches sites that have not yet updated successfully today in the background.</li>
+</ol>
+<p><strong>Requirements:</strong> Windows 10 or 11, x64, and Microsoft Edge WebView2 Runtime. Install the runtime if MWB reports that it is missing.</p>
+<blockquote>
+<p><strong>MWB does not bundle a site list.</strong> Add sites yourself or explicitly subscribe to an external public catalog. The catalog is optional, and inclusion does not imply endorsement by the author.</p>
+</blockquote>
+<h2>When data is refreshed</h2>
+<p>MWB shows locally saved quotes first, then checks in the background which sites have not updated successfully today.</p>
+<ul>
+<li><strong>Already updated today:</strong> The saved result is kept without another routine fetch that day.</li>
+<li><strong>Not yet updated today:</strong> The site is queued for a background fetch; a site you manually request is prioritized.</li>
+<li><strong>Fetch failure:</strong> The last successful quote remains visible with its last-successful-fetch time.</li>
+<li><strong>Automatic retries:</strong> Failed and not-yet-updated sites are retried until they complete or the failure and not-updated counts remain unchanged for three consecutive rounds.</li>
+</ul>
+<p>Each site page shows its <strong>last successful fetch time</strong>. Today&#39;s data is marked green; older data is marked red with a warning that it may be stale. “Today” follows local midnight on your computer. Official prices and the exchange rate are also synchronized daily; if a sync fails, the last successful values are retained.</p>
+<p>“Awaiting confirmation” is separate from “Login required”: it means MWB has not yet established whether the site&#39;s catalog is publicly accessible.</p>
+<h2>Privacy and data</h2>
+<ul>
+<li>Site settings and account details are stored locally. Sensitive fields such as saved passwords, cookies, and access tokens are protected with Windows DPAPI for the current user.</li>
+<li>Network features contact sites you add, as well as official-price, exchange-rate, catalog-subscription, and update sources. Sign-in, key creation, and check-in actions communicate with the corresponding site.</li>
+<li>“Share a site to the public catalog” is an explicit action and shares only the site address—not accounts, passwords, cookies, balances, or keys.</li>
+<li>Exports let you choose whether to include sensitive information. <strong>An export containing sensitive information may include credentials in plain text; do not share it publicly.</strong></li>
+</ul>
+<p>For bug reports, include the app version and steps to reproduce, and redact sensitive details from screenshots. Never post API keys, cookies, account details, or your full database in a public issue.</p>
+<h2>Support the project</h2>
+<p><strong>MWB is currently free to use.</strong> This does not mean API calls through relay services are free; usage charges are set by the respective providers.</p>
+<p>If MWB has saved you time comparing prices or organizing sites, you are welcome to make a voluntary contribution to support ongoing maintenance and compatibility work. Contributions are optional and do not affect access to any feature.</p>
+<div align="center">
+<img src="docs/images/donate-en.png" width="340" alt="Optional contribution QR code" />
+<p>Thank you for your support and thoughtful feedback.</p>
+</div>
+
+<h2>Feedback and responsible use</h2>
+<p>Report incorrect prices, unsupported sites, or interface issues through <a href="https://github.com/zzyzzy2357/MWB/issues">GitHub Issues</a>. For pricing issues, include the model, group, billing unit, and the price displayed by the site when possible.</p>
+<p>MWB organizes and compares prices; it does not provide relay services or process recharges. Quotes can vary with fetch time, account permissions, promotions, tier rules, and exchange rates. The lowest displayed quote is not a guarantee of service quality or model authenticity. Verify the terms and test with a small amount before relying on a provider.</p>
+<p>This project uses a custom free-to-use license. Personal and commercial use of the software is free; redistribution is subject to the <a href="https://github.com/zzyzzy2357/MWB/blob/main/LICENSE">LICENSE</a>.</p>
+</section></article></main><script>(function(){const panels={zh:document.getElementById("panel-zh"),en:document.getElementById("panel-en")};const tabs={zh:document.getElementById("tab-zh"),en:document.getElementById("tab-en")};function setLang(lang,save){for(const key of ["zh","en"]){const active=key===lang;panels[key].hidden=!active;tabs[key].setAttribute("aria-pressed",String(active));}document.documentElement.lang=lang==="en"?"en":"zh-CN";document.title=lang==="en"?"MWB · Du Liang Heng | Project Guide":"度量衡 · MWB | 项目说明";if(save){try{localStorage.setItem("mwb-guide-language",lang);}catch(_){}}}for(const key of ["zh","en"])tabs[key].addEventListener("click",()=>setLang(key,true));let preferred="zh";try{preferred=localStorage.getItem("mwb-guide-language")||"zh";}catch(_){}setLang(preferred==="en"?"en":"zh",false);})();</script></html>
