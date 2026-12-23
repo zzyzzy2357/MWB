@@ -46,7 +46,7 @@ Availability depends on the site's interfaces, permissions, and your sign-in sta
 
 DLH manages your personal relay sites locally. Site settings, saved quotes, and app preferences stay on your computer. You do not need to send your site list or account details to a DLH-operated centralized account service. Saved cookies and access tokens are encrypted with Windows DPAPI for the current Windows user.
 
-Network features still contact sites you add, official-price and exchange-rate sources, the community catalog, and update services as needed. Uploading to the public catalog is an explicit action and submits only the selected site's public information, without local accounts, passwords, keys, or balances. Exports that include sensitive data may contain readable credentials and should be protected.
+Network features still contact sites you add, official-price and exchange-rate sources, the community catalog, and update services as needed. Uploading to the public catalog is an explicit action and submits only the selected site's public information, without local accounts, passwords, keys, or balances. Exports that include sensitive data may contain readable credentials and should be protected. Site submissions first go to the [DLH-Site-Inbox temporary repository](https://github.com/zzyzzy2357/DLH-Site-Inbox) for maintainer review, then approved entries are published to the [formal DLH-Site catalog](https://github.com/zzyzzy2357/DLH-Site). Login, registration, and clipboard-target URLs are published for the app to use, although they are hidden from ordinary site details.
 
 ### Share useful discoveries and find community sites
 
